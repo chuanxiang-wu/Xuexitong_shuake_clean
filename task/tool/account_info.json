@@ -1,0 +1,22 @@
+{
+  "browser": "edge",
+  "driver_path": "edgedriver_win64\\msedgedriver.exe",
+  "phone_number": "",
+  "password": "",
+  "cour": [],
+  "choice": "不刷题",
+  "speed": "1",
+  "task_type": "章节",
+  "pass_face": 0,
+  "pass_vido": 0,
+  "video_title_choice": "随机答题",
+  "discussion_choice": "跳过讨论",
+  "lock_screen": 0,
+  "multi_device": 0,
+  "timer_active": 0,
+  "timer_start": "04:00:00",
+  "timer_end": "03:00:00",
+  "API": "",
+  "after_finish_question": "",
+  "homework": ""
+}
